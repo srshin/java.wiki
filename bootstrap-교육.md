@@ -1,4 +1,6 @@
 # 2019. 02.23
+박성용: skyshop5210@gmail.com
+
 # 개발환경 : visual studio code 
 https://fontawesome.com/start
 참조 사이트: http://sypbootstrap.dothome.co.kr/
