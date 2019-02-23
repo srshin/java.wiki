@@ -9,9 +9,9 @@ Ctrl + Shift + K
 https://drive.google.com/drive/folders/1rPyiGloTvG8g-A3ki4fWSmwmx__SJcbp
 
 
-``
-<html lang="ko">
+# code
 
+<html lang="ko">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -389,5 +389,3 @@ https://drive.google.com/drive/folders/1rPyiGloTvG8g-A3ki4fWSmwmx__SJcbp
 </body>
 
 </html>
-
-``
