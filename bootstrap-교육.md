@@ -11,5 +11,12 @@ Ctrl + Shift + K
 row : padding삭제 disply flex속성 사용(한 줄안에 요소들이 좌측으로 붙게 됨) 
 
 비주얼 스튜디오 코드에서 한 줄 지우기 단축키
-
+```
+fig = plt.figure(figsize=(5,4))
+ax= fig.add_subplot(1,1,1)
+ax.scatter(tips['total_bill'], tips['tip'])
+ax.set_title('Totla Bill과 Tip의 산점도 그래프')
+ax.set_xlabel('Total bill')
+ax.set_ylabel('Tip')
+```
 
